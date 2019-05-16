@@ -1,5 +1,3 @@
-# Welcome to the SeeFood wiki!
-
 ## Description
 
 With this wiki page, I will be documenting and logging my progress in improving my model for this binary classification problem. Logs can be found below.
